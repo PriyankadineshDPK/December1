@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dec 1</title>
+</head>
+<body>
+   <h4>Task 1</h4>
+   <script>
+    for (let i=1; i<=10; i++){
+       console.log(i);
+     document.write(i);
+    }
+   </script> 
+   <hr>
+   <h4>Task 2</h4>
+   <script>
+for(let e=2; e<=20; e++){
+    if(e % 2==0){
+        console.log(e);
+        document.write(e);
+    }
+}
+   </script>
+<hr>
+<h4>Task 3</h4>
+<script>
+    let count=10;
+    while(count>=1){
+        console.log(count);
+       document.write(count);
+         count--;
+    }
+</script><hr>
+<h4>Task 4</h4>
+<script>
+    let a=0;
+    const print="Hello world";
+    do{
+        console.log(print);
+        document.write(print);
+        a++;
+    }while (a<5);
+</script><hr>
+<h4>Task 5</h4>
+<script>
+const fruits = ['apple', 'banana', 'cherry'];
+for (const fruit of fruits) {
+  console.log(fruit);
+  document.write(fruit);
+}
+</script><hr>
+<h4>Task 6</h4>
+<script>
+    const car={
+        brand:"Toyota",
+        model:"Corolla",
+        year:"2025",
+        color:"blue"
+    };
+    for(const key in car){
+        console.log(key+":" + car[key]);
+        document.write(key+":" + car[key]);
+    }
+</script><hr>
+<h4>Task 7</h4>
+<script>
+    let sum=0;
+    for (let a=1; a<=10; a++){
+     sum+=a;   
+    }document.write(sum);
+    console.log(sum);
+</script><hr>
+<h4>Task 8</h4>
+<script>
+ const number=[10,40,70,30];
+ const numbers = [10, 45, 32, 60, 8, 99, 12];
+let firstNumberGreaterThan50 = undefined;
+
+for (let f = 0; f < numbers.length; f++) {
+  const currentNumber = numbers[f];
+
+  if (currentNumber > 50) {
+    firstNumberGreaterThan50 = currentNumber;
+    console.log("Found the first number greater than 50:", firstNumberGreaterThan50);
+    document.write("Found the first number greater than 50:", firstNumberGreaterThan50);
+        break;
+  }
+  }
+
+if (firstNumberGreaterThan50 !== undefined) {
+  console.log("The process stopped at the number:", firstNumberGreaterThan50);
+  document.write("The process stopped at the number:", firstNumberGreaterThan50);
+} else {
+  console.log("No number greater than 50 was found in the array.");
+  document.write("No number greater than 50 was found in the array.");
+}
+</script><hr>
+<h4>Task 9</h4>
+<script>
+    for (let t=1; t<=10; t++){
+        if(t%3===0){
+            continue;
+        }console.log(t);
+        document.write(t);
+    }
+</script><hr>
+<h4>Task 10</h4>
+<script>
+    const m=5;
+    console.log(m);
+    for (let v=1;v<=10;v++){
+        const result=m*v;
+        console.log(result);
+        document.write(result);
+    }
+</script><hr>
+<h4>Task 11</h4>
+<script>
+    function reverseString(str){
+        let reversedStr ="";
+        for(let s=str.length-1;s>=0;s--){
+            reversedStr += str[s];
+        }return reversedStr;
+    }const o="Welcome";
+    const reversed = reverseString(o);
+    console.log(o);
+    console.log(reversed);
+    document.write(o);
+    document.write(reversed);
+</script><hr>
+<h4>Task 12</h4>
+<script>
+    function countVowels(str){
+        let vowelCount=0;
+        const vowels ="aeiouAEIOU";
+        for (const char of str){
+            if(vowels.includes(char)){
+                vowelCount++;
+            }
+        }return vowelCount;
+    }  
+const inputString="abcei";
+const coun=countVowels("inpurStrings");
+document.write(coun)
+console.log(coun);
+</script><hr>
+<h4>Task 13</h4>
+<script>
+const numb = [12, 45, 6, 89, 23, 54, 7, 90, 15];
+let maxNumber = numb[0]; 
+for (let l = 1; l < numb.length; l++) {
+  const currentNumber = numb[l];
+  if (currentNumber > maxNumber) {
+    maxNumber = currentNumber;
+  }
+}
+console.log("The array is:", numb);
+console.log("The largest number in the array is:", maxNumber);
+document.write("The array is", numb);
+document.write("The largest number in the array is:", maxNumber);
+</script><hr>
+<h4>Task 14</h4>
+<script>
+    for(let o=1; o<=50; o++){
+        if(o%2 !==0){
+            console.log(o);
+            document.write(o);
+        }
+    }
+</script><hr>
+<h4>Task 15</h4>
+<script>
+    let um=0;
+    for(let aa=1;aa<=100;aa++){
+        if(aa%2===0){
+            um +=aa;        }
+    }document.write(+um);
+    console.log(+um);
+
+</script>
+</body>
+</html>
